@@ -2784,7 +2784,7 @@ processors:
       channels: 2
       process_channels: [0, 1] (*)
       filename: /tmp/capture
-      format: S16_LE
+      format: F32_LE
 ```
 
   Parameters:
